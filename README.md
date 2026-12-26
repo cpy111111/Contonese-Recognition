@@ -3,7 +3,7 @@
 
 ## 在线展示
 
-https://cpy111111.github.io/-/
+https://cpy111111.github.io/Contonese-Recognition/
 
 单文件作品展示页：`index.html`（全部样式、图表与脚本内嵌，可离线打开）。
 部署说明见 [部署说明.md](部署说明.md)。
